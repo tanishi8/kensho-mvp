@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T22:03:42.479480+00:00",
+  "generated_at": "2026-12-04T11:30:23.887356+00:00",
   "rank_by": "roi",
-  "count": 42,
+  "count": 43,
   "stats": {
     "candidate": 15,
     "applied": 1,
@@ -14,6 +14,93 @@
     "win_rate": 0.5
   },
   "items": [
+    {
+      "id": "ea11d180765d",
+      "title": "10万円分のソニーポイントが当たる豪華会員限定キャンペーン",
+      "link": "https://kensho-everyday.com/archives/276429",
+      "source": "懸賞主婦",
+      "method": "ネット",
+      "genre": "金券",
+      "win_count": null,
+      "prize_value": 100000,
+      "manual_lottery": false,
+      "local": true,
+      "preference_hit": false,
+      "score": 2.393,
+      "roi": 0.2393,
+      "deadline": null,
+      "status": "candidate",
+      "applied_at": null,
+      "comment_advice": "コメント欄があれば、具体的な応募理由と使い道を記入推奨。",
+      "comment_suggestions": [
+        "以前から関心があり、この機会にぜひ応募したいと思いました。当選しましたら毎日の買い物で大切に使わせていただきます。",
+        "御社の取り組みに共感しており、応援しています。当選しましたら本や日用品の購入にありがたく使います。"
+      ],
+      "sns": {
+        "platform": "web",
+        "label": "応募ページを開く",
+        "open_url": "https://kensho-everyday.com/archives/276429",
+        "action": "応募フォーム/ページを開く"
+      }
+    },
+    {
+      "id": "3b2562d5582e",
+      "title": "吉岡里帆サイン入りタンブラーやGINONの6缶パックも当たるアサヒビールの写真投稿キャンペーン",
+      "link": "https://www.asahibeer.co.jp/brand/ginon/cp/261201-261231/",
+      "source": "懸賞主婦",
+      "method": "instagram",
+      "genre": "食品",
+      "win_count": null,
+      "prize_value": null,
+      "manual_lottery": false,
+      "local": false,
+      "preference_hit": true,
+      "score": 0.974,
+      "roi": 0.1948,
+      "deadline": null,
+      "status": "candidate",
+      "applied_at": null,
+      "comment_advice": "手選考の可能性あり：丁寧なコメント・具体的な使い道が有利。",
+      "comment_suggestions": [
+        "こちらのブランドの味が以前から大好きで、新作も気になっていました。当選しましたら家族みんなで食卓を囲む時間に味わいたいです。",
+        "家族みんながこのメーカーのファンです。当選しましたら週末のおうち時間のお供にしたいです。"
+      ],
+      "sns": {
+        "platform": "instagram",
+        "label": "Instagramで開く（フォロー/投稿）",
+        "open_url": "https://www.instagram.com/explore/tags/%E5%90%89%E5%B2%A1%E9%87%8C%E5%B8%86%E3%82%B5%E3%82%A4%E3%83%B3%E5%85%A5%E3%82%8A%E3%82%BF%E3%83%B3%E3%83%96%E3%83%A9%E3%83%BC%E3%82%84GINON%E3%81%AE6%E7%BC%B6%E3%83%91%E3%83%83%E3%82%AF%E3%82%82%E5%BD%93%E3%81%9F%E3%82%8B",
+        "action": "投稿を開き、あなたがフォロー／規定ハッシュタグで投稿"
+      }
+    },
+    {
+      "id": "0977e4c5acd3",
+      "title": "豪華！「テーブルナイフ＆電子レンジ調理器」が当たる♪Instagramフォロー＆いいねキャンペーン",
+      "link": "https://www.sinq.co.jp/",
+      "source": "キャンなび（メーカー横断）",
+      "method": "instagram",
+      "genre": "家電",
+      "win_count": null,
+      "prize_value": null,
+      "manual_lottery": false,
+      "local": false,
+      "preference_hit": false,
+      "score": 0.888,
+      "roi": 0.1775,
+      "deadline": null,
+      "status": "candidate",
+      "applied_at": null,
+      "comment_advice": "手選考の可能性あり：丁寧なコメント・具体的な使い道が有利。",
+      "comment_suggestions": [
+        "購入を検討していた商品で、口コミも参考にしていました。当選しましたら毎日の生活がより快適になりそうで楽しみです。",
+        "この機能が暮らしにぴったりだと感じています。当選しましたら古くなった家電の買い替えを考えていたので嬉しいです。"
+      ],
+      "sns": {
+        "platform": "instagram",
+        "label": "Instagramで開く（フォロー/投稿）",
+        "open_url": "https://www.instagram.com/explore/tags/%E8%B1%AA%E8%8F%AF%EF%BC%81%E3%80%8C%E3%83%86%E3%83%BC%E3%83%96%E3%83%AB%E3%83%8A%E3%82%A4%E3%83%95%EF%BC%86%E9%9B%BB%E5%AD%90%E3%83%AC%E3%83%B3%E3%82%B8%E8%AA%BF%E7%90%86%E5%99%A8%E3%80%8D%E3%81%8C%E5%BD%93%E3%81%9F%E3%82%8B%E2%99%AAInst",
+        "action": "投稿を開き、あなたがフォロー／規定ハッシュタグで投稿"
+      }
+    },
     {
       "id": "4803bff0a70d",
       "title": "東伊豆スタンプラリー",
@@ -102,38 +189,67 @@
       }
     },
     {
-      "id": "bc6ada91f8b3",
-      "title": "【ヤオコー×ハーゲンダッツ】ハーゲンダッツ商品詰め合わせやヤオコー商品券も当たる会員限定クローズド懸賞",
-      "link": "https://nc.yaoko-net.com/campaigns/2612haagen-dazs/",
+      "id": "077ec6c93117",
+      "title": "20組40名様に話題の映画の劇場招待券が当たる日本アカデミー賞 話題賞 投票キャンペーン",
+      "link": "https://www.1242.com/academy/",
       "source": "懸賞主婦",
       "method": "ネット",
-      "genre": "金券",
-      "win_count": null,
-      "prize_value": 1000,
+      "genre": "旅行",
+      "win_count": 40,
+      "prize_value": null,
       "manual_lottery": false,
-      "local": true,
+      "local": false,
       "preference_hit": false,
-      "score": 1.438,
-      "roi": 0.1438,
+      "score": 1.158,
+      "roi": 0.1158,
       "deadline": null,
       "status": "candidate",
       "applied_at": null,
       "comment_advice": "コメント欄があれば、具体的な応募理由と使い道を記入推奨。",
       "comment_suggestions": [
-        "以前から関心があり、この機会にぜひ応募したいと思いました。当選しましたら毎日の買い物で大切に使わせていただきます。",
-        "御社の取り組みに共感しており、応援しています。当選しましたら本や日用品の購入にありがたく使います。"
+        "この地域にずっと行ってみたいと思っていました。当選しましたらなかなか行けなかった家族旅行を実現したいです。",
+        "ご当地の魅力に以前から惹かれていました。当選しましたら日頃の疲れを癒やすご褒美の時間にしたいです。"
       ],
       "sns": {
         "platform": "web",
         "label": "応募ページを開く",
-        "open_url": "https://nc.yaoko-net.com/campaigns/2612haagen-dazs/",
+        "open_url": "https://www.1242.com/academy/",
         "action": "応募フォーム/ページを開く"
       }
     },
     {
-      "id": "0977e4c5acd3",
+      "id": "b0ae5a837d53",
+      "title": "Nintendo Switch 2が当たる楽天ブックスの楽天モバイル利用者限定キャンペーン",
+      "link": "https://click.linksynergy.com/fs-bin/click?id=Rr8Uy5V7Kro&offerid=946283&RD_PARM1=https%253A%252F%252Fbooks.rakuten.co.jp%252Fevent%252Fcampaign%252Fmobile%252Fchotokusai%252F--hybrid--https%253A%252F%252Fbooks.rakuten.co.jp%252Fevent%252Fcampaign%252Fmobile%252Fchotokusai%252F&subid=&type=10&tmpid=11045",
+      "source": "懸賞主婦",
+      "method": "ネット",
+      "genre": "家電",
+      "win_count": null,
+      "prize_value": 500,
+      "manual_lottery": false,
+      "local": true,
+      "preference_hit": false,
+      "score": 0.897,
+      "roi": 0.0897,
+      "deadline": null,
+      "status": "candidate",
+      "applied_at": null,
+      "comment_advice": "コメント欄があれば、具体的な応募理由と使い道を記入推奨。",
+      "comment_suggestions": [
+        "購入を検討していた商品で、口コミも参考にしていました。当選しましたら毎日の生活がより快適になりそうで楽しみです。",
+        "この機能が暮らしにぴったりだと感じています。当選しましたら古くなった家電の買い替えを考えていたので嬉しいです。"
+      ],
+      "sns": {
+        "platform": "web",
+        "label": "応募ページを開く",
+        "open_url": "https://click.linksynergy.com/fs-bin/click?id=Rr8Uy5V7Kro&offerid=946283&RD_PARM1=https%253A%252F%252Fbooks.rakuten.co.jp%252Fevent%252Fcampaign%252Fmobile%252Fchotokusai%252F--hybrid--https%253A%252F%252Fbooks.rakuten.co.jp%252Fevent%252Fcampaign%252Fmobile%252Fchotokusai%252F&subid=&type=10&tmpid=11045",
+        "action": "応募フォーム/ページを開く"
+      }
+    },
+    {
+      "id": "4eccf8049267",
       "title": "ハッカ油　Instagramプレゼントキャンペーン",
-      "link": "https://www.sinq.co.jp/",
+      "link": "https://camnavi.net/%e3%83%8f%e3%83%83%e3%82%ab%e6%b2%b9%e3%80%80instagram%e3%83%97%e3%83%ac%e3%82%bc%e3%83%b3%e3%83%88%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3/",
       "source": "キャンなび（メーカー横断）",
       "method": "instagram",
       "genre": "その他",
@@ -218,60 +334,89 @@
       }
     },
     {
-      "id": "a3f4abe971fd",
-      "title": "BIOHEAL BOHのプロバイオダーム 3Dリフティングクリームが当たる楽天のキャンペーン",
-      "link": "https://raxy.rakuten.co.jp/campaign/202612pre-biohealboh/",
+      "id": "6610a61f96c9",
+      "title": "スノードーム＆チョコレートのセットが当たる家庭画報ドットコムの会員限定キャンペーン",
+      "link": "https://www.kateigaho.com/food/temiyage/183621",
       "source": "懸賞主婦",
       "method": "ネット",
-      "genre": "家電",
+      "genre": "食品",
       "win_count": null,
       "prize_value": null,
       "manual_lottery": false,
-      "local": false,
+      "local": true,
       "preference_hit": false,
-      "score": 0.792,
-      "roi": 0.0792,
+      "score": 0.869,
+      "roi": 0.0869,
       "deadline": null,
       "status": "candidate",
       "applied_at": null,
       "comment_advice": "コメント欄があれば、具体的な応募理由と使い道を記入推奨。",
       "comment_suggestions": [
-        "購入を検討していた商品で、口コミも参考にしていました。当選しましたら毎日の生活がより快適になりそうで楽しみです。",
-        "この機能が暮らしにぴったりだと感じています。当選しましたら古くなった家電の買い替えを考えていたので嬉しいです。"
+        "こちらのブランドの味が以前から大好きで、新作も気になっていました。当選しましたら家族みんなで食卓を囲む時間に味わいたいです。",
+        "家族みんながこのメーカーのファンです。当選しましたら週末のおうち時間のお供にしたいです。"
       ],
       "sns": {
         "platform": "web",
         "label": "応募ページを開く",
-        "open_url": "https://raxy.rakuten.co.jp/campaign/202612pre-biohealboh/",
+        "open_url": "https://www.kateigaho.com/food/temiyage/183621",
         "action": "応募フォーム/ページを開く"
       }
     },
     {
-      "id": "c6cc2d4d2b96",
-      "title": "総額50万円分の豪華賞品が当たるJBRCのリサイクルクイズキャンペーン",
-      "link": "https://www.jbrc-mob.com/campaign/",
+      "id": "4833e2a41f8d",
+      "title": "【アピタ、ピアゴ、ユーストア、ロビン・フッド×ネスレ】ネスカフェ ゴールドブレンド バリスタ フィフティやmajicaポイントも当たる会員限定クローズド懸賞",
+      "link": "https://www.uny.co.jp/campaign/nescafe_20261201/?top_osusume",
       "source": "懸賞主婦",
-      "method": "アンケート",
-      "genre": "金券",
+      "method": "ネット",
+      "genre": "その他",
       "win_count": null,
-      "prize_value": 500000,
+      "prize_value": null,
       "manual_lottery": false,
-      "local": false,
+      "local": true,
       "preference_hit": false,
-      "score": 1.377,
-      "roi": 0.0459,
+      "score": 0.717,
+      "roi": 0.0717,
       "deadline": null,
       "status": "candidate",
       "applied_at": null,
-      "comment_advice": "手選考の可能性あり：丁寧なコメント・具体的な使い道が有利。",
+      "comment_advice": "コメント欄があれば、具体的な応募理由と使い道を記入推奨。",
       "comment_suggestions": [
-        "以前から関心があり、この機会にぜひ応募したいと思いました。当選しましたら毎日の買い物で大切に使わせていただきます。",
-        "御社の取り組みに共感しており、応援しています。当選しましたら本や日用品の購入にありがたく使います。"
+        "以前から関心があり、この機会にぜひ応募したいと思いました。当選しましたら生活の中で大切に活用させていただきます。",
+        "御社の取り組みに共感しており、応援しています。当選しましたら前から気になっていたので試してみたいです。"
       ],
       "sns": {
         "platform": "web",
         "label": "応募ページを開く",
-        "open_url": "https://www.jbrc-mob.com/campaign/",
+        "open_url": "https://www.uny.co.jp/campaign/nescafe_20261201/?top_osusume",
+        "action": "応募フォーム/ページを開く"
+      }
+    },
+    {
+      "id": "29a90815e6e8",
+      "title": "信州のスキー場リフト券が当たる信州、長野の観光情報サイト「THE信州」プレゼント懸賞",
+      "link": "https://www.the-shinshu.com/19_present/present_ski.html",
+      "source": "懸賞主婦",
+      "method": "ネット",
+      "genre": "その他",
+      "win_count": null,
+      "prize_value": null,
+      "manual_lottery": false,
+      "local": false,
+      "preference_hit": false,
+      "score": 0.398,
+      "roi": 0.0398,
+      "deadline": null,
+      "status": "candidate",
+      "applied_at": null,
+      "comment_advice": "コメント欄があれば、具体的な応募理由と使い道を記入推奨。",
+      "comment_suggestions": [
+        "以前から関心があり、この機会にぜひ応募したいと思いました。当選しましたら生活の中で大切に活用させていただきます。",
+        "御社の取り組みに共感しており、応援しています。当選しましたら前から気になっていたので試してみたいです。"
+      ],
+      "sns": {
+        "platform": "web",
+        "label": "応募ページを開く",
+        "open_url": "https://www.the-shinshu.com/19_present/present_ski.html",
         "action": "応募フォーム/ページを開く"
       }
     },
@@ -334,37 +479,8 @@
       }
     },
     {
-      "id": "dbce5fa60c40",
-      "title": "キッザニア甲子園 入場チケットが当たる阪神電気鉄道のLINEキャンペーン",
-      "link": "https://hanshin-enkachi.com/news/2026-12-02-13546/",
-      "source": "懸賞主婦",
-      "method": "x",
-      "genre": "旅行",
-      "win_count": 12,
-      "prize_value": null,
-      "manual_lottery": false,
-      "local": false,
-      "preference_hit": false,
-      "score": 0.07,
-      "roi": 0.0351,
-      "deadline": null,
-      "status": "candidate",
-      "applied_at": null,
-      "comment_advice": "X拡散型：自動抽選が多くコメント効果は限定的。引用RTで具体的に書くと手動抽選時に有利。",
-      "comment_suggestions": [
-        "この地域にずっと行ってみたいと思っていました。当選しましたらなかなか行けなかった家族旅行を実現したいです。",
-        "ご当地の魅力に以前から惹かれていました。当選しましたら日頃の疲れを癒やすご褒美の時間にしたいです。"
-      ],
-      "sns": {
-        "platform": "x",
-        "label": "Xで開く（RT/フォロー）",
-        "open_url": "https://x.com/search?q=%E3%82%AD%E3%83%83%E3%82%B6%E3%83%8B%E3%82%A2%E7%94%B2%E5%AD%90%E5%9C%92%20%E5%85%A5%E5%A0%B4%E3%83%81%E3%82%B1%E3%83%83%E3%83%88%E3%81%8C%E5%BD%93%E3%81%9F%E3%82%8B%E9%98%AA%E7%A5%9E%E9%9B%BB%E6%B0%97%E9%89%84%E9%81%93%E3%81%AELINE%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3&f=live",
-        "action": "元投稿を開き、あなたが1タップでリポスト＆フォロー"
-      }
-    },
-    {
       "id": "20d1a2af0ff5",
-      "title": "Amazon eギフトカード最大1万円分が当たるMIRESI：視えない未来のXキャンペーン",
+      "title": "えらべるPay最大1万円分がその場で当たる信長の野望 出陣のXキャンペーン",
       "link": "https://ac.baby-calendar.jp/aa1S88X4cX56e50d/cl/?bId=6677h607&bannerNum=10",
       "source": "懸賞主婦",
       "method": "x",
@@ -387,7 +503,7 @@
       "sns": {
         "platform": "x",
         "label": "Xで開く（RT/フォロー）",
-        "open_url": "https://x.com/search?q=Amazon%20e%E3%82%AE%E3%83%95%E3%83%88%E3%82%AB%E3%83%BC%E3%83%89%E6%9C%80%E5%A4%A71%E4%B8%87%E5%86%86%E5%88%86%E3%81%8C%E5%BD%93%E3%81%9F%E3%82%8BMIRESI%EF%BC%9A%E8%A6%96%E3%81%88%E3%81%AA%E3%81%84%E6%9C%AA%E6%9D%A5%E3%81%AEX%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3&f=live",
+        "open_url": "https://x.com/search?q=%E3%81%88%E3%82%89%E3%81%B9%E3%82%8BPay%E6%9C%80%E5%A4%A71%E4%B8%87%E5%86%86%E5%88%86%E3%81%8C%E3%81%9D%E3%81%AE%E5%A0%B4%E3%81%A7%E5%BD%93%E3%81%9F%E3%82%8B%E4%BF%A1%E9%95%B7%E3%81%AE%E9%87%8E%E6%9C%9B%20%E5%87%BA%E9%99%A3%E3%81%AEX%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3&f=live",
         "action": "元投稿を開き、あなたが1タップでリポスト＆フォロー"
       }
     },
@@ -421,19 +537,19 @@
       }
     },
     {
-      "id": "663912f059fc",
-      "title": "2,000名様にセブンイレブン選べるギフトがその場で当たる長谷工グループのLINEキャンペーン",
-      "link": "https://kensho-everyday.com/archives/244620",
+      "id": "cbdb943d2369",
+      "title": "LiveオリジナルTシャツやアマギフなどがその場で当たるXキャンペーン",
+      "link": "https://kensho-everyday.com/archives/237961",
       "source": "懸賞主婦",
       "method": "x",
       "genre": "金券",
-      "win_count": 2000,
-      "prize_value": null,
+      "win_count": null,
+      "prize_value": 5000,
       "manual_lottery": false,
       "local": false,
       "preference_hit": false,
-      "score": 0.063,
-      "roi": 0.0315,
+      "score": 0.06,
+      "roi": 0.0298,
       "deadline": null,
       "status": "candidate",
       "applied_at": null,
@@ -445,14 +561,43 @@
       "sns": {
         "platform": "x",
         "label": "Xで開く（RT/フォロー）",
-        "open_url": "https://x.com/search?q=2%2C000%E5%90%8D%E6%A7%98%E3%81%AB%E3%82%BB%E3%83%96%E3%83%B3%E3%82%A4%E3%83%AC%E3%83%96%E3%83%B3%E9%81%B8%E3%81%B9%E3%82%8B%E3%82%AE%E3%83%95%E3%83%88%E3%81%8C%E3%81%9D%E3%81%AE%E5%A0%B4%E3%81%A7%E5%BD%93%E3%81%9F%E3%82%8B%E9%95%B7%E8%B0%B7%E5%B7%A5%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AELINE%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3&f=live",
+        "open_url": "https://x.com/search?q=Live%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%ABT%E3%82%B7%E3%83%A3%E3%83%84%E3%82%84%E3%82%A2%E3%83%9E%E3%82%AE%E3%83%95%E3%81%AA%E3%81%A9%E3%81%8C%E3%81%9D%E3%81%AE%E5%A0%B4%E3%81%A7%E5%BD%93%E3%81%9F%E3%82%8BX%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3&f=live",
         "action": "元投稿を開き、あなたが1タップでリポスト＆フォロー"
       }
     },
     {
-      "id": "9bbf4d68cb07",
+      "id": "c31980caa655",
+      "title": "毎月140名様にえらべるPay500ポイントがその場で当たる東武トップツアーズのLINE懸賞",
+      "link": "https://kensho-everyday.com/archives/292327",
+      "source": "懸賞主婦",
+      "method": "x",
+      "genre": "金券",
+      "win_count": 140,
+      "prize_value": null,
+      "manual_lottery": false,
+      "local": false,
+      "preference_hit": false,
+      "score": 0.058,
+      "roi": 0.029,
+      "deadline": null,
+      "status": "candidate",
+      "applied_at": null,
+      "comment_advice": "X拡散型：自動抽選が多くコメント効果は限定的。引用RTで具体的に書くと手動抽選時に有利。",
+      "comment_suggestions": [
+        "以前から関心があり、この機会にぜひ応募したいと思いました。当選しましたら毎日の買い物で大切に使わせていただきます。",
+        "御社の取り組みに共感しており、応援しています。当選しましたら本や日用品の購入にありがたく使います。"
+      ],
+      "sns": {
+        "platform": "x",
+        "label": "Xで開く（RT/フォロー）",
+        "open_url": "https://x.com/search?q=%E6%AF%8E%E6%9C%88140%E5%90%8D%E6%A7%98%E3%81%AB%E3%81%88%E3%82%89%E3%81%B9%E3%82%8BPay500%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E3%81%8C%E3%81%9D%E3%81%AE%E5%A0%B4%E3%81%A7%E5%BD%93%E3%81%9F%E3%82%8B%E6%9D%B1%E6%AD%A6%E3%83%88%E3%83%83%E3%83%97%E3%83%84%E3%82%A2%E3%83%BC%E3%82%BA%E3%81%AELINE%E6%87%B8%E8%B3%9E&f=live",
+        "action": "元投稿を開き、あなたが1タップでリポスト＆フォロー"
+      }
+    },
+    {
+      "id": "8066af7fa48a",
       "title": "【LINE懸賞】アサヒビール人気商品6本セット​を100名様にプレゼント",
-      "link": "https://www.asahibeer-cp.jp/survey/0000003299/",
+      "link": "https://kenshou.club/archives/984537",
       "source": "懸賞CLUB（メーカー横断）",
       "method": "x",
       "genre": "食品",
@@ -479,9 +624,9 @@
       }
     },
     {
-      "id": "9051c42eafb5",
+      "id": "8f86b719ca73",
       "title": "ZOZO限定Freadaオリジナル巾着を300名様にプレゼント",
-      "link": "https://zozo.jp/event/elove/",
+      "link": "https://kenshou.club/archives/984552",
       "source": "懸賞CLUB（メーカー横断）",
       "method": "不明",
       "genre": "日用品",
@@ -503,7 +648,7 @@
       "sns": {
         "platform": "web",
         "label": "応募ページを開く",
-        "open_url": "https://zozo.jp/event/elove/",
+        "open_url": "https://kenshou.club/archives/984552",
         "action": "応募フォーム/ページを開く"
       }
     },
@@ -537,67 +682,67 @@
       }
     },
     {
-      "id": "65272a38da00",
-      "title": "毎月開催☆あきたの特産品などが当たるクイズキャンペーン",
-      "link": "https://kensho-everyday.com/archives/101918",
+      "id": "ed18dd7bd0f2",
+      "title": "トミカのスクランブルポリスステーションやリカちゃんのピピッ！とリカペイスーパーマーケットも当たるタカラトミーのXキャンペーン",
+      "link": "https://www.takaratomy.co.jp/event/t2xmasdrama2026cp/",
       "source": "懸賞主婦",
-      "method": "アンケート",
-      "genre": "食品",
+      "method": "x",
+      "genre": "金券",
       "win_count": null,
       "prize_value": null,
       "manual_lottery": false,
       "local": false,
-      "preference_hit": true,
-      "score": 0.79,
-      "roi": 0.0263,
-      "deadline": null,
-      "status": "candidate",
-      "applied_at": null,
-      "comment_advice": "手選考の可能性あり：丁寧なコメント・具体的な使い道が有利。",
-      "comment_suggestions": [
-        "こちらのブランドの味が以前から大好きで、新作も気になっていました。当選しましたら家族みんなで食卓を囲む時間に味わいたいです。",
-        "家族みんながこのメーカーのファンです。当選しましたら週末のおうち時間のお供にしたいです。"
-      ],
-      "sns": {
-        "platform": "web",
-        "label": "応募ページを開く",
-        "open_url": "https://kensho-everyday.com/archives/101918",
-        "action": "応募フォーム/ページを開く"
-      }
-    },
-    {
-      "id": "79f77becd199",
-      "title": "【セブン‐イレブン】ちいかわオリジナルグッズなどが当たるクローズドキャンペーン",
-      "link": "https://www.sej.co.jp/cmp/ck2612/receipt/",
-      "source": "懸賞主婦",
-      "method": "不明",
-      "genre": "金券",
-      "win_count": null,
-      "prize_value": 1000,
-      "manual_lottery": false,
-      "local": false,
       "preference_hit": false,
-      "score": 0.242,
+      "score": 0.048,
       "roi": 0.0242,
       "deadline": null,
       "status": "candidate",
       "applied_at": null,
-      "comment_advice": "コメント欄があれば、具体的な応募理由と使い道を記入推奨。",
+      "comment_advice": "X拡散型：自動抽選が多くコメント効果は限定的。引用RTで具体的に書くと手動抽選時に有利。",
       "comment_suggestions": [
         "以前から関心があり、この機会にぜひ応募したいと思いました。当選しましたら毎日の買い物で大切に使わせていただきます。",
         "御社の取り組みに共感しており、応援しています。当選しましたら本や日用品の購入にありがたく使います。"
       ],
       "sns": {
+        "platform": "x",
+        "label": "Xで開く（RT/フォロー）",
+        "open_url": "https://x.com/search?q=%E3%83%88%E3%83%9F%E3%82%AB%E3%81%AE%E3%82%B9%E3%82%AF%E3%83%A9%E3%83%B3%E3%83%96%E3%83%AB%E3%83%9D%E3%83%AA%E3%82%B9%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%84%E3%83%AA%E3%82%AB%E3%81%A1%E3%82%83%E3%82%93%E3%81%AE%E3%83%94%E3%83%94%E3%83%83%EF%BC%81%E3%81%A8%E3%83%AA%E3%82%AB%E3%83%9A%E3%82%A4%E3%82%B9%E3%83%BC%E3%83%91%E3%83%BC%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88%E3%82%82%E5%BD%93%E3%81%9F%E3%82%8B%E3%82%BF%E3%82%AB&f=live",
+        "action": "元投稿を開き、あなたが1タップでリポスト＆フォロー"
+      }
+    },
+    {
+      "id": "4a1842b7f213",
+      "title": "ディズニーグッズが当たる金沢ケーブル・加賀ケーブルご加入者限定キャンペーン",
+      "link": "https://www.kanazawacable.jp/form/?form=disney",
+      "source": "懸賞主婦",
+      "method": "不明",
+      "genre": "その他",
+      "win_count": null,
+      "prize_value": null,
+      "manual_lottery": false,
+      "local": true,
+      "preference_hit": false,
+      "score": 0.217,
+      "roi": 0.0217,
+      "deadline": null,
+      "status": "candidate",
+      "applied_at": null,
+      "comment_advice": "コメント欄があれば、具体的な応募理由と使い道を記入推奨。",
+      "comment_suggestions": [
+        "以前から関心があり、この機会にぜひ応募したいと思いました。当選しましたら生活の中で大切に活用させていただきます。",
+        "御社の取り組みに共感しており、応援しています。当選しましたら前から気になっていたので試してみたいです。"
+      ],
+      "sns": {
         "platform": "web",
         "label": "応募ページを開く",
-        "open_url": "https://www.sej.co.jp/cmp/ck2612/receipt/",
+        "open_url": "https://www.kanazawacable.jp/form/?form=disney",
         "action": "応募フォーム/ページを開く"
       }
     },
     {
-      "id": "5802ac6aea24",
+      "id": "2a9613cdc7f6",
       "title": "プチッと鍋 デカポクッションを300名様にプレゼント",
-      "link": "https://www.ebarafoods.com/campaign/dekapocushioncp202611/",
+      "link": "https://kenshou.club/archives/984558",
       "source": "懸賞CLUB（メーカー横断）",
       "method": "アンケート",
       "genre": "食品",
@@ -619,36 +764,7 @@
       "sns": {
         "platform": "web",
         "label": "応募ページを開く",
-        "open_url": "https://www.ebarafoods.com/campaign/dekapocushioncp202611/",
-        "action": "応募フォーム/ページを開く"
-      }
-    },
-    {
-      "id": "40bfd0275726",
-      "title": "【ウエルシア・マルエツ・カスミ】1,500名様にWAON POINT10,000ポイントが当たるクローズドキャンペーン",
-      "link": "https://www.smartwaon.com/ext/001/WP2nd_202612cp",
-      "source": "懸賞主婦",
-      "method": "不明",
-      "genre": "その他",
-      "win_count": 1500,
-      "prize_value": null,
-      "manual_lottery": false,
-      "local": false,
-      "preference_hit": false,
-      "score": 0.157,
-      "roi": 0.0157,
-      "deadline": null,
-      "status": "candidate",
-      "applied_at": null,
-      "comment_advice": "コメント欄があれば、具体的な応募理由と使い道を記入推奨。",
-      "comment_suggestions": [
-        "以前から関心があり、この機会にぜひ応募したいと思いました。当選しましたら生活の中で大切に活用させていただきます。",
-        "御社の取り組みに共感しており、応援しています。当選しましたら前から気になっていたので試してみたいです。"
-      ],
-      "sns": {
-        "platform": "web",
-        "label": "応募ページを開く",
-        "open_url": "https://www.smartwaon.com/ext/001/WP2nd_202612cp",
+        "open_url": "https://kenshou.club/archives/984558",
         "action": "応募フォーム/ページを開く"
       }
     },
@@ -682,31 +798,31 @@
       }
     },
     {
-      "id": "7d6d0024176e",
-      "title": "ピュレアのスキンケアアイテムがお試しできるモニター懸賞",
-      "link": "https://mimist.mimitv.jp/projects/BlnqdN81Ooy2D4yT7dmx65mzRejb4Kw9",
+      "id": "762accea6806",
+      "title": "沢の鶴商品がお試しできるモニター募集キャンペーン",
+      "link": "https://kensho-everyday.com/archives/230064",
       "source": "懸賞主婦",
       "method": "アンケート",
-      "genre": "日用品",
+      "genre": "食品",
       "win_count": null,
       "prize_value": null,
       "manual_lottery": false,
       "local": false,
       "preference_hit": false,
-      "score": 0.385,
-      "roi": 0.0128,
+      "score": 0.439,
+      "roi": 0.0146,
       "deadline": null,
       "status": "candidate",
       "applied_at": null,
       "comment_advice": "手選考の可能性あり：丁寧なコメント・具体的な使い道が有利。",
       "comment_suggestions": [
-        "普段から愛用していて、品質の良さを実感しています。当選しましたら毎日の暮らしで実際に使って良さを実感したいです。",
-        "気になっていた商品なので、ぜひ試してみたいです。当選しましたら家事の時短に役立てたいです。"
+        "こちらのブランドの味が以前から大好きで、新作も気になっていました。当選しましたら家族みんなで食卓を囲む時間に味わいたいです。",
+        "家族みんながこのメーカーのファンです。当選しましたら週末のおうち時間のお供にしたいです。"
       ],
       "sns": {
         "platform": "web",
         "label": "応募ページを開く",
-        "open_url": "https://mimist.mimitv.jp/projects/BlnqdN81Ooy2D4yT7dmx65mzRejb4Kw9",
+        "open_url": "https://kensho-everyday.com/archives/230064",
         "action": "応募フォーム/ページを開く"
       }
     },
@@ -740,8 +856,37 @@
       }
     },
     {
+      "id": "363a1bac26ab",
+      "title": "毎週金曜開催！ESSEonlineのプレゼントキャンペーン",
+      "link": "https://kensho-everyday.com/archives/279176",
+      "source": "懸賞主婦",
+      "method": "アンケート",
+      "genre": "その他",
+      "win_count": null,
+      "prize_value": null,
+      "manual_lottery": false,
+      "local": false,
+      "preference_hit": false,
+      "score": 0.362,
+      "roi": 0.0121,
+      "deadline": null,
+      "status": "candidate",
+      "applied_at": null,
+      "comment_advice": "手選考の可能性あり：丁寧なコメント・具体的な使い道が有利。",
+      "comment_suggestions": [
+        "以前から関心があり、この機会にぜひ応募したいと思いました。当選しましたら生活の中で大切に活用させていただきます。",
+        "御社の取り組みに共感しており、応援しています。当選しましたら前から気になっていたので試してみたいです。"
+      ],
+      "sns": {
+        "platform": "web",
+        "label": "応募ページを開く",
+        "open_url": "https://kensho-everyday.com/archives/279176",
+        "action": "応募フォーム/ページを開く"
+      }
+    },
+    {
       "id": "0977e4c5acd3",
-      "title": "年越しおかし プレゼントキャンペーン",
+      "title": "シクラメン プレゼントキャンペーン",
       "link": "https://www.sinq.co.jp/",
       "source": "キャンなび（メーカー横断）",
       "method": "不明",
@@ -769,9 +914,9 @@
       }
     },
     {
-      "id": "0977e4c5acd3",
+      "id": "e7523255306d",
       "title": "年越しおかし プレゼントキャンペーン",
-      "link": "https://www.sinq.co.jp/",
+      "link": "https://camnavi.net/%e5%b9%b4%e8%b6%8a%e3%81%97%e3%81%8a%e3%81%8b%e3%81%97-%e3%83%97%e3%83%ac%e3%82%bc%e3%83%b3%e3%83%88%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3-2/",
       "source": "キャンなび（メーカー横断）",
       "method": "不明",
       "genre": "その他",
@@ -793,7 +938,36 @@
       "sns": {
         "platform": "web",
         "label": "応募ページを開く",
-        "open_url": "https://www.sinq.co.jp/",
+        "open_url": "https://camnavi.net/%e5%b9%b4%e8%b6%8a%e3%81%97%e3%81%8a%e3%81%8b%e3%81%97-%e3%83%97%e3%83%ac%e3%82%bc%e3%83%b3%e3%83%88%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3-2/",
+        "action": "応募フォーム/ページを開く"
+      }
+    },
+    {
+      "id": "ba4f9abc89ef",
+      "title": "年越しおかし プレゼントキャンペーン",
+      "link": "https://camnavi.net/%e5%b9%b4%e8%b6%8a%e3%81%97%e3%81%8a%e3%81%8b%e3%81%97-%e3%83%97%e3%83%ac%e3%82%bc%e3%83%b3%e3%83%88%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3/",
+      "source": "キャンなび（メーカー横断）",
+      "method": "不明",
+      "genre": "その他",
+      "win_count": null,
+      "prize_value": null,
+      "manual_lottery": false,
+      "local": false,
+      "preference_hit": false,
+      "score": 0.121,
+      "roi": 0.0121,
+      "deadline": null,
+      "status": "candidate",
+      "applied_at": null,
+      "comment_advice": "コメント欄があれば、具体的な応募理由と使い道を記入推奨。",
+      "comment_suggestions": [
+        "以前から関心があり、この機会にぜひ応募したいと思いました。当選しましたら生活の中で大切に活用させていただきます。",
+        "御社の取り組みに共感しており、応援しています。当選しましたら前から気になっていたので試してみたいです。"
+      ],
+      "sns": {
+        "platform": "web",
+        "label": "応募ページを開く",
+        "open_url": "https://camnavi.net/%e5%b9%b4%e8%b6%8a%e3%81%97%e3%81%8a%e3%81%8b%e3%81%97-%e3%83%97%e3%83%ac%e3%82%bc%e3%83%b3%e3%83%88%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3/",
         "action": "応募フォーム/ページを開く"
       }
     },
@@ -885,270 +1059,96 @@
       }
     },
     {
-      "id": "6dd79581d089",
-      "title": "生活堂 × タカギ プレゼントキャンペーン",
-      "link": "https://camnavi.net/%e7%94%9f%e6%b4%bb%e5%a0%82-x-%e3%82%bf%e3%82%ab%e3%82%ae-%e3%83%97%e3%83%ac%e3%82%bc%e3%83%b3%e3%83%88%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3-2/",
-      "source": "キャンなび（メーカー横断）",
-      "method": "不明",
-      "genre": "その他",
-      "win_count": null,
-      "prize_value": null,
-      "manual_lottery": false,
-      "local": false,
-      "preference_hit": false,
-      "score": 0.121,
-      "roi": 0.0121,
-      "deadline": null,
-      "status": "candidate",
-      "applied_at": null,
-      "comment_advice": "コメント欄があれば、具体的な応募理由と使い道を記入推奨。",
-      "comment_suggestions": [
-        "以前から関心があり、この機会にぜひ応募したいと思いました。当選しましたら生活の中で大切に活用させていただきます。",
-        "御社の取り組みに共感しており、応援しています。当選しましたら前から気になっていたので試してみたいです。"
-      ],
-      "sns": {
-        "platform": "web",
-        "label": "応募ページを開く",
-        "open_url": "https://camnavi.net/%e7%94%9f%e6%b4%bb%e5%a0%82-x-%e3%82%bf%e3%82%ab%e3%82%ae-%e3%83%97%e3%83%ac%e3%82%bc%e3%83%b3%e3%83%88%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3-2/",
-        "action": "応募フォーム/ページを開く"
-      }
-    },
-    {
-      "id": "5230059d2417",
-      "title": "【ヤオコー】ヤオコー商品券やヤオコーカードポイントも当たる会員限定鏡餅購入キャンペーン",
-      "link": "https://nc.yaoko-net.com/campaigns/2612mochi/",
+      "id": "33dffcbc46a8",
+      "title": "映画ハッピーリストの舞台挨拶や阿部寛サイン入りフォトカードも当たる豪華キャンペーン",
+      "link": "https://ticket.moviewalker.jp/campaign/landingpage/202612010001?ref=bnr",
       "source": "懸賞主婦",
       "method": "クローズド",
-      "genre": "金券",
+      "genre": "旅行",
       "win_count": null,
-      "prize_value": 20000,
+      "prize_value": null,
       "manual_lottery": false,
       "local": true,
       "preference_hit": false,
-      "score": 2.37,
-      "roi": 0.0046,
+      "score": 2.182,
+      "roi": 0.0042,
       "deadline": null,
       "status": "candidate",
       "applied_at": null,
       "comment_advice": "手選考の可能性あり：丁寧なコメント・具体的な使い道が有利。",
       "comment_suggestions": [
-        "以前から関心があり、この機会にぜひ応募したいと思いました。当選しましたら毎日の買い物で大切に使わせていただきます。",
-        "御社の取り組みに共感しており、応援しています。当選しましたら本や日用品の購入にありがたく使います。"
+        "この地域にずっと行ってみたいと思っていました。当選しましたらなかなか行けなかった家族旅行を実現したいです。",
+        "ご当地の魅力に以前から惹かれていました。当選しましたら日頃の疲れを癒やすご褒美の時間にしたいです。"
       ],
       "sns": {
         "platform": "web",
         "label": "応募ページを開く",
-        "open_url": "https://nc.yaoko-net.com/campaigns/2612mochi/",
+        "open_url": "https://ticket.moviewalker.jp/campaign/landingpage/202612010001?ref=bnr",
         "action": "応募フォーム/ページを開く"
       }
     },
     {
-      "id": "b3d8b517e258",
-      "title": "5,000名様にえらべるPay最大2,000ポイントが当たるネピアのクローズドキャンペーン",
-      "link": "https://sslcamp.jp/nepia-paycp3",
-      "source": "懸賞主婦",
-      "method": "クローズド",
-      "genre": "金券",
-      "win_count": 5000,
-      "prize_value": 2000,
-      "manual_lottery": false,
-      "local": false,
-      "preference_hit": false,
-      "score": 1.315,
-      "roi": 0.0025,
-      "deadline": null,
-      "status": "candidate",
-      "applied_at": null,
-      "comment_advice": "手選考の可能性あり：丁寧なコメント・具体的な使い道が有利。",
-      "comment_suggestions": [
-        "以前から関心があり、この機会にぜひ応募したいと思いました。当選しましたら毎日の買い物で大切に使わせていただきます。",
-        "御社の取り組みに共感しており、応援しています。当選しましたら本や日用品の購入にありがたく使います。"
-      ],
-      "sns": {
-        "platform": "web",
-        "label": "応募ページを開く",
-        "open_url": "https://sslcamp.jp/nepia-paycp3",
-        "action": "応募フォーム/ページを開く"
-      }
-    },
-    {
-      "id": "d66cea09b180",
-      "title": "合計500名様にデジタルギフト券が当たる南日本酪農協同のレシートキャンペーン",
-      "link": "https://www.dairy-milk.co.jp/campaign/dairy-milk-2026/",
+      "id": "1291bc6a7606",
+      "title": "全プレもアリ！ICExメンバーに会える限定イベント招待券や直筆サイン入りチェキも当たるByUpのレシートキャンペーン",
+      "link": "https://kaminii-icex-cp.com/",
       "source": "懸賞主婦",
       "method": "レシート",
-      "genre": "金券",
-      "win_count": 500,
-      "prize_value": 3000,
+      "genre": "旅行",
+      "win_count": null,
+      "prize_value": null,
       "manual_lottery": false,
-      "local": false,
+      "local": true,
       "preference_hit": false,
-      "score": 1.278,
-      "roi": 0.0025,
+      "score": 2.182,
+      "roi": 0.0042,
       "deadline": null,
       "status": "candidate",
       "applied_at": null,
       "comment_advice": "手選考の可能性あり：丁寧なコメント・具体的な使い道が有利。",
       "comment_suggestions": [
-        "以前から関心があり、この機会にぜひ応募したいと思いました。当選しましたら毎日の買い物で大切に使わせていただきます。",
-        "御社の取り組みに共感しており、応援しています。当選しましたら本や日用品の購入にありがたく使います。"
+        "この地域にずっと行ってみたいと思っていました。当選しましたらなかなか行けなかった家族旅行を実現したいです。",
+        "ご当地の魅力に以前から惹かれていました。当選しましたら日頃の疲れを癒やすご褒美の時間にしたいです。"
       ],
       "sns": {
         "platform": "web",
         "label": "応募ページを開く",
-        "open_url": "https://www.dairy-milk.co.jp/campaign/dairy-milk-2026/",
+        "open_url": "https://kaminii-icex-cp.com/",
         "action": "応募フォーム/ページを開く"
       }
     },
     {
-      "id": "c8e466c5ccc2",
-      "title": "全額キャッシュバックが当たる！PAL CLOSETの豪華クローズドキャンペーン",
-      "link": "https://www.palcloset.jp/shared/pc_pal/event/palcloset/2026/christmas/",
+      "id": "ca8c20412018",
+      "title": "全プレもアリ！PlayStation周辺機器が当たるソニー×SoftBankのクローズドキャンペーン",
+      "link": "https://blog.ja.playstation.com/2026/12/04/20261204-playstation-softbank-promotion-s/",
       "source": "懸賞主婦",
       "method": "クローズド",
-      "genre": "現金",
+      "genre": "家電",
       "win_count": null,
       "prize_value": null,
       "manual_lottery": false,
       "local": false,
       "preference_hit": false,
-      "score": 1.265,
-      "roi": 0.0024,
-      "deadline": null,
-      "status": "candidate",
-      "applied_at": null,
-      "comment_advice": "手選考の可能性あり：丁寧なコメント・具体的な使い道が有利。",
-      "comment_suggestions": [
-        "以前から関心があり、この機会にぜひ応募したいと思いました。当選しましたら家族との時間や日々の生活費の足しにさせていただきたいです。",
-        "御社の取り組みに共感しており、応援しています。当選しましたら前から欲しかったものの購入資金にしたいです。"
-      ],
-      "sns": {
-        "platform": "web",
-        "label": "応募ページを開く",
-        "open_url": "https://www.palcloset.jp/shared/pc_pal/event/palcloset/2026/christmas/",
-        "action": "応募フォーム/ページを開く"
-      }
-    },
-    {
-      "id": "d9dd10bc2b7a",
-      "title": "毎月抽選！G-SHOCKやAmazonギフトカードも当たるKENWOODの豪華クローズドキャンペーン",
-      "link": "https://www.kenwood.com/jp/car/80_syunen_2_cp/",
-      "source": "懸賞主婦",
-      "method": "クローズド",
-      "genre": "金券",
-      "win_count": null,
-      "prize_value": 2000,
-      "manual_lottery": false,
-      "local": false,
-      "preference_hit": false,
-      "score": 1.011,
-      "roi": 0.0019,
-      "deadline": null,
-      "status": "candidate",
-      "applied_at": null,
-      "comment_advice": "手選考の可能性あり：丁寧なコメント・具体的な使い道が有利。",
-      "comment_suggestions": [
-        "以前から関心があり、この機会にぜひ応募したいと思いました。当選しましたら毎日の買い物で大切に使わせていただきます。",
-        "御社の取り組みに共感しており、応援しています。当選しましたら本や日用品の購入にありがたく使います。"
-      ],
-      "sns": {
-        "platform": "web",
-        "label": "応募ページを開く",
-        "open_url": "https://www.kenwood.com/jp/car/80_syunen_2_cp/",
-        "action": "応募フォーム/ページを開く"
-      }
-    },
-    {
-      "id": "51d2cfd65c16",
-      "title": "えらべるPayが当たるいなばペットフードのレシートキャンペーン",
-      "link": "https://www.inaba-petfood.co.jp/frozen_campaign/",
-      "source": "懸賞主婦",
-      "method": "レシート",
-      "genre": "金券",
-      "win_count": null,
-      "prize_value": 2000,
-      "manual_lottery": false,
-      "local": false,
-      "preference_hit": false,
-      "score": 1.011,
-      "roi": 0.0019,
-      "deadline": null,
-      "status": "candidate",
-      "applied_at": null,
-      "comment_advice": "手選考の可能性あり：丁寧なコメント・具体的な使い道が有利。",
-      "comment_suggestions": [
-        "以前から関心があり、この機会にぜひ応募したいと思いました。当選しましたら毎日の買い物で大切に使わせていただきます。",
-        "御社の取り組みに共感しており、応援しています。当選しましたら本や日用品の購入にありがたく使います。"
-      ],
-      "sns": {
-        "platform": "web",
-        "label": "応募ページを開く",
-        "open_url": "https://www.inaba-petfood.co.jp/frozen_campaign/",
-        "action": "応募フォーム/ページを開く"
-      }
-    },
-    {
-      "id": "eee0e5aaee06",
-      "title": "スイーツカタログギフトやQUOカードPayも当たる石井食品のクローズドキャンペーン",
-      "link": "https://cp-page.com/lp/ishiifood/jukenmeshicp2026/index.html",
-      "source": "懸賞主婦",
-      "method": "クローズド",
-      "genre": "金券",
-      "win_count": null,
-      "prize_value": 1000,
-      "manual_lottery": false,
-      "local": false,
-      "preference_hit": false,
-      "score": 0.92,
+      "score": 0.912,
       "roi": 0.0018,
       "deadline": null,
       "status": "candidate",
       "applied_at": null,
       "comment_advice": "手選考の可能性あり：丁寧なコメント・具体的な使い道が有利。",
       "comment_suggestions": [
-        "以前から関心があり、この機会にぜひ応募したいと思いました。当選しましたら毎日の買い物で大切に使わせていただきます。",
-        "御社の取り組みに共感しており、応援しています。当選しましたら本や日用品の購入にありがたく使います。"
+        "購入を検討していた商品で、口コミも参考にしていました。当選しましたら毎日の生活がより快適になりそうで楽しみです。",
+        "この機能が暮らしにぴったりだと感じています。当選しましたら古くなった家電の買い替えを考えていたので嬉しいです。"
       ],
       "sns": {
         "platform": "web",
         "label": "応募ページを開く",
-        "open_url": "https://cp-page.com/lp/ishiifood/jukenmeshicp2026/index.html",
+        "open_url": "https://blog.ja.playstation.com/2026/12/04/20261204-playstation-softbank-promotion-s/",
         "action": "応募フォーム/ページを開く"
       }
     },
     {
-      "id": "127996bd639e",
-      "title": "BRUNO コンパクトホットプレートやえらべるPayも当たる森永乳業のクローズドキャンペーン",
-      "link": "https://www.morinagamilk.co.jp/products/brand/Piknik/campaign26_01/",
-      "source": "懸賞主婦",
-      "method": "クローズド",
-      "genre": "金券",
-      "win_count": null,
-      "prize_value": 1000,
-      "manual_lottery": false,
-      "local": false,
-      "preference_hit": false,
-      "score": 0.92,
-      "roi": 0.0018,
-      "deadline": null,
-      "status": "candidate",
-      "applied_at": null,
-      "comment_advice": "手選考の可能性あり：丁寧なコメント・具体的な使い道が有利。",
-      "comment_suggestions": [
-        "以前から関心があり、この機会にぜひ応募したいと思いました。当選しましたら毎日の買い物で大切に使わせていただきます。",
-        "御社の取り組みに共感しており、応援しています。当選しましたら本や日用品の購入にありがたく使います。"
-      ],
-      "sns": {
-        "platform": "web",
-        "label": "応募ページを開く",
-        "open_url": "https://www.morinagamilk.co.jp/products/brand/Piknik/campaign26_01/",
-        "action": "応募フォーム/ページを開く"
-      }
-    },
-    {
-      "id": "0b9b6b243310",
-      "title": "オリジナルクッションやQUOカードPayも当たるカバヤ食品のレシートキャンペーン",
-      "link": "https://www.kabaya.co.jp/products/catalog/sakupan/campain/",
+      "id": "460d579cc1a4",
+      "title": "【ラルズ×キリンビバレッジ】レイコップのUVふとんクリーナーやBRUNOのガラスエアフライヤーも当たるレシート懸賞",
+      "link": "https://www.ralse.co.jp/campaign/detail/2026120130.html",
       "source": "懸賞主婦",
       "method": "レシート",
       "genre": "金券",
@@ -1170,36 +1170,7 @@
       "sns": {
         "platform": "web",
         "label": "応募ページを開く",
-        "open_url": "https://www.kabaya.co.jp/products/catalog/sakupan/campain/",
-        "action": "応募フォーム/ページを開く"
-      }
-    },
-    {
-      "id": "b14e399fd044",
-      "title": "赤楚衛二オリジナルQUOカードやオリジナルバケットハットも当たるブルボンのレシートキャンペーン",
-      "link": "https://bourbon.ownly.jp/story/39436",
-      "source": "懸賞主婦",
-      "method": "レシート",
-      "genre": "金券",
-      "win_count": null,
-      "prize_value": 500,
-      "manual_lottery": false,
-      "local": false,
-      "preference_hit": false,
-      "score": 0.829,
-      "roi": 0.0016,
-      "deadline": null,
-      "status": "candidate",
-      "applied_at": null,
-      "comment_advice": "手選考の可能性あり：丁寧なコメント・具体的な使い道が有利。",
-      "comment_suggestions": [
-        "以前から関心があり、この機会にぜひ応募したいと思いました。当選しましたら毎日の買い物で大切に使わせていただきます。",
-        "御社の取り組みに共感しており、応援しています。当選しましたら本や日用品の購入にありがたく使います。"
-      ],
-      "sns": {
-        "platform": "web",
-        "label": "応募ページを開く",
-        "open_url": "https://bourbon.ownly.jp/story/39436",
+        "open_url": "https://www.ralse.co.jp/campaign/detail/2026120130.html",
         "action": "応募フォーム/ページを開く"
       }
     },
@@ -1229,6 +1200,64 @@
         "platform": "web",
         "label": "応募ページを開く",
         "open_url": "https://tokaikensyo.com/sweepstakes/new/",
+        "action": "応募フォーム/ページを開く"
+      }
+    },
+    {
+      "id": "3dcc639759b9",
+      "title": "VALORANT Champions Tour Pacificコラボグッズが当たるネスレのキットカット バー購入キャンペーン",
+      "link": "https://kitkat.nestle.jp/vct-pacific-collaboration-campaign",
+      "source": "懸賞主婦",
+      "method": "クローズド",
+      "genre": "その他",
+      "win_count": null,
+      "prize_value": null,
+      "manual_lottery": false,
+      "local": false,
+      "preference_hit": false,
+      "score": 0.458,
+      "roi": 0.0009,
+      "deadline": null,
+      "status": "candidate",
+      "applied_at": null,
+      "comment_advice": "手選考の可能性あり：丁寧なコメント・具体的な使い道が有利。",
+      "comment_suggestions": [
+        "以前から関心があり、この機会にぜひ応募したいと思いました。当選しましたら生活の中で大切に活用させていただきます。",
+        "御社の取り組みに共感しており、応援しています。当選しましたら前から気になっていたので試してみたいです。"
+      ],
+      "sns": {
+        "platform": "web",
+        "label": "応募ページを開く",
+        "open_url": "https://kitkat.nestle.jp/vct-pacific-collaboration-campaign",
+        "action": "応募フォーム/ページを開く"
+      }
+    },
+    {
+      "id": "53a532ff36ad",
+      "title": "mofusandオリジナルタオルキャップが当たるグリコのレシートキャンペーン",
+      "link": "https://cp.glico.com/almond-2026wtr/",
+      "source": "懸賞主婦",
+      "method": "レシート",
+      "genre": "その他",
+      "win_count": null,
+      "prize_value": null,
+      "manual_lottery": false,
+      "local": false,
+      "preference_hit": false,
+      "score": 0.458,
+      "roi": 0.0009,
+      "deadline": null,
+      "status": "candidate",
+      "applied_at": null,
+      "comment_advice": "手選考の可能性あり：丁寧なコメント・具体的な使い道が有利。",
+      "comment_suggestions": [
+        "以前から関心があり、この機会にぜひ応募したいと思いました。当選しましたら生活の中で大切に活用させていただきます。",
+        "御社の取り組みに共感しており、応援しています。当選しましたら前から気になっていたので試してみたいです。"
+      ],
+      "sns": {
+        "platform": "web",
+        "label": "応募ページを開く",
+        "open_url": "https://cp.glico.com/almond-2026wtr/",
         "action": "応募フォーム/ページを開く"
       }
     }
